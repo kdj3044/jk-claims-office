@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jkclaims.co.kr/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/advice.html</loc>
@@ -32,6 +33,7 @@
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-fall.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-high-cancer.html</loc>
@@ -68,21 +70,27 @@
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-disability.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-disease.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-dispute.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-injury.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-traffic.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/changwon.html</loc>
@@ -113,6 +121,7 @@
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-brain-infarction.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-dental.html</loc>
@@ -131,12 +140,14 @@
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-spine-fracture.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-surgery-definition.html</loc>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-water-leak.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jkclaims.co.kr/case-disability-after-expiry.html</loc>
@@ -177,5 +188,29 @@
   <url>
     <loc>https://jkclaims.co.kr/case-clinical-trial-hospital-disclosure.html</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://jkclaims.co.kr/case-traffic-preexisting.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jkclaims.co.kr/case-traffic-housewife.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jkclaims.co.kr/case-artificial-joint.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jkclaims.co.kr/case-borderline-tumor.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jkclaims.co.kr/case-termination-period.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://jkclaims.co.kr/case-independent-adjuster.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
