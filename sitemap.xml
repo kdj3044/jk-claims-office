@@ -70,7 +70,8 @@
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-disability.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
+
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-disease.html</loc>
@@ -86,11 +87,13 @@
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases-traffic.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
+
   </url>
   <url>
     <loc>https://jkclaims.co.kr/cases.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
+
   </url>
   <url>
     <loc>https://jkclaims.co.kr/changwon.html</loc>
@@ -213,4 +216,9 @@
     <loc>https://jkclaims.co.kr/case-independent-adjuster.html</loc>
     <lastmod>2026-12-28</lastmod>
   </url>
+  <url><loc>https://jkclaims.co.kr/case-family-care.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://jkclaims.co.kr/case-daily-wage.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://jkclaims.co.kr/case-facial-scar.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://jkclaims.co.kr/case-prior-impairment.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://jkclaims.co.kr/case-smell-loss.html</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
